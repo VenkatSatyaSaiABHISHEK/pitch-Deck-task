@@ -1,0 +1,201 @@
+{
+  "company": {
+    "name": "Veltrix Cloud",
+    "description": "Veltrix Cloud helps mid-market engineering teams eliminate wasted AWS and GCP spend through automated workload right-sizing.",
+    "industry": "B2B FinOps SaaS",
+    "stage": "Seed+",
+    "founded_year": 2023,
+    "headquarters": "San Francisco, CA",
+    "website": "https://veltrixcloud.example.com"
+  },
+  "revenue": [
+    {
+      "metric": "Annual Revenue",
+      "value": 500000.0,
+      "currency": "USD",
+      "unit": null,
+      "period": "2025",
+      "claim_type": "actual",
+      "page": 4,
+      "evidence": "2025 Annual revenue reached $500,000 USD across 42 paying enterprise customers.",
+      "confidence": "high"
+    },
+    {
+      "metric": "Monthly Recurring Revenue",
+      "value": 45000.0,
+      "currency": "USD",
+      "unit": null,
+      "period": "December 2025",
+      "claim_type": "actual",
+      "page": 4,
+      "evidence": "Monthly recurring revenue (MRR) in December 2025 stood at $45,000 USD.",
+      "confidence": "high"
+    },
+    {
+      "metric": "Average Contract Value",
+      "value": 12000.0,
+      "currency": "USD",
+      "unit": null,
+      "period": "per year",
+      "claim_type": "actual",
+      "page": 4,
+      "evidence": "Average contract value (ACV) is $12,000 USD per year.",
+      "confidence": "high"
+    },
+    {
+      "metric": "Annual Revenue",
+      "value": 300000.0,
+      "currency": "USD",
+      "unit": null,
+      "period": "2025",
+      "claim_type": "actual",
+      "page": 9,
+      "evidence": "2025 Annual revenue: $300,000 USD (unaudited management summary).",
+      "confidence": "high"
+    },
+    {
+      "metric": "Operating Expenses",
+      "value": 780000.0,
+      "currency": "USD",
+      "unit": null,
+      "period": "2025",
+      "claim_type": "actual",
+      "page": 9,
+      "evidence": "Operating expenses totaled $780,000 USD in 2025.",
+      "confidence": "high"
+    },
+    {
+      "metric": "Annual Revenue",
+      "value": 1800000.0,
+      "currency": "USD",
+      "unit": null,
+      "period": "2026",
+      "claim_type": "projection",
+      "page": 10,
+      "evidence": "Projected 2026 Annual revenue (2026E): $1,800,000 USD.",
+      "confidence": "high"
+    }
+  ],
+  "users": [
+    {
+      "metric": "Monthly Active Users",
+      "value": 25000.0,
+      "unit": "engineers",
+      "period": "Q4 2025",
+      "claim_type": "actual",
+      "page": 5,
+      "evidence": "Monthly Active Users (MAU): 25,000 engineers monitoring clusters in Q4 2025.",
+      "confidence": "high"
+    },
+    {
+      "metric": "Daily Active Users",
+      "value": 6400.0,
+      "unit": "platform operators",
+      "period": "Q4 2025",
+      "claim_type": "actual",
+      "page": 5,
+      "evidence": "Daily Active Users (DAU): 6,400 active platform operators.",
+      "confidence": "high"
+    },
+    {
+      "metric": "Monthly Active Users",
+      "value": 18000.0,
+      "unit": null,
+      "period": "Q4 2025",
+      "claim_type": "actual",
+      "page": 8,
+      "evidence": "Platform telemetry shows 18,000 Monthly Active Users (MAU) in Q4 2025.",
+      "confidence": "high"
+    }
+  ],
+  "funding": [
+    {
+      "amount": 2000000.0,
+      "currency": "USD",
+      "funding_type": "Seed+ Round",
+      "valuation": 14000000.0,
+      "use_of_funds": "55% Engineering, 30% Go-To-Market, 15% Cloud Infrastructure",
+      "period": null,
+      "page": 11,
+      "evidence": "Funding Ask: Raising $2,000,000 USD Seed+ Round. Pre-money valuation: $14,000,000 USD. Use of funds: 55% Engineering, 30% Go-To-Market, 15% Cloud Infrastructure.",
+      "confidence": "high"
+    }
+  ],
+  "growth_claims": [
+    {
+      "metric": "YoY Revenue Growth",
+      "value": 185.0,
+      "unit": "%",
+      "period": "2025",
+      "claim_type": "actual",
+      "page": 6,
+      "evidence": "YoY Revenue Growth: 185% in 2025 compared to 2024.",
+      "confidence": "high"
+    },
+    {
+      "metric": "Net Dollar Retention",
+      "value": 124.0,
+      "unit": "%",
+      "period": "annual cohorts",
+      "claim_type": "actual",
+      "page": 6,
+      "evidence": "Net Dollar Retention (NDR): 124% across annual cohorts.",
+      "confidence": "high"
+    }
+  ],
+  "financial_metrics": [
+    {
+      "metric": "Gross Margin",
+      "value": 82.0,
+      "currency": null,
+      "unit": "%",
+      "period": "2025",
+      "claim_type": "actual",
+      "page": 7,
+      "evidence": "Gross Margin: 82% in 2025.",
+      "confidence": "high"
+    }
+  ],
+  "missing_information": [],
+  "document_id": "doc_5e43cf0348a0",
+  "filename": "sample_pitch_deck.pdf",
+  "analyzed_at": "2026-12-18T00:23:16.295751+00:00",
+  "total_pages": 12,
+  "total_chunks": 12,
+  "inconsistencies": [
+    {
+      "id": "INC-001",
+      "metric": "Annual Revenue",
+      "category": "revenue",
+      "first_value": "USD 500,000",
+      "first_page": 4,
+      "first_period": "2025",
+      "first_evidence": "2025 Annual revenue reached $500,000 USD across 42 paying enterprise customers.",
+      "second_value": "USD 300,000",
+      "second_page": 9,
+      "second_period": "2025",
+      "second_evidence": "2025 Annual revenue: $300,000 USD (unaudited management summary).",
+      "explanation": "Conflicting Annual Revenue figures: Page 4 states USD 500,000 (2025) whereas Page 9 states USD 300,000 (2025).",
+      "severity": "high",
+      "suggested_action": "Reconcile Annual Revenue between Slide 4 and Slide 9 against audited financial statements or clarify reporting period.",
+      "needs_manual_review": false
+    },
+    {
+      "id": "INC-002",
+      "metric": "Monthly Active Users",
+      "category": "users",
+      "first_value": "25,000 engineers",
+      "first_page": 5,
+      "first_period": "Q4 2025",
+      "first_evidence": "Monthly Active Users (MAU): 25,000 engineers monitoring clusters in Q4 2025.",
+      "second_value": "18,000",
+      "second_page": 8,
+      "second_period": "Q4 2025",
+      "second_evidence": "Platform telemetry shows 18,000 Monthly Active Users (MAU) in Q4 2025.",
+      "explanation": "Conflicting Monthly Active Users counts: Page 5 reports 25,000 engineers while Page 8 reports 18,000.",
+      "severity": "high",
+      "suggested_action": "Verify Monthly Active Users definition and measurement date on Slides 5 and 8.",
+      "needs_manual_review": false
+    }
+  ]
+}
